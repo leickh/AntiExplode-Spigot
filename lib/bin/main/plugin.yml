@@ -1,9 +1,0 @@
-
-# User-facing information
-name: AntiExplode-Spigot
-author: Lena "leickh" Ickhorn
-version: 0.1.0
-
-# Technnical Details
-main: com.ickhorn.antiexplode.Plugin
-api-version: 1.21
